@@ -6,7 +6,12 @@
   },
   "autoload": {
     "psr-4": {
-      "App\\": "src/"
+      "App\\": "src/",
+      "Route\\": "src/Route/",
+      "Controller\\": "src/Controller/",
+      "Services\\": "src/Services/",
+      "Models\\": "src/Models/",
+      "Repositories\\": "src/Repositories/"
     }
   },
   "autoload-dev": {
